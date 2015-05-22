@@ -1,5 +1,5 @@
 Initially, we need to set up some registers and "allocate" some space for our bootloader and kernel to run.
-
+````
 +--------------------+ 0xFFFF (high memory)
 |                    |
 |    Free   Space    |
@@ -18,3 +18,4 @@ Initially, we need to set up some registers and "allocate" some space for our bo
 |--------------------| 0x07C0 (BIOS loads 512 bytes here)
 |                    |
 +--------------------+ 0x0000 (low memory)
+````
